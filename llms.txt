@@ -17,10 +17,20 @@
 
 ## Key pages
 - [Home](https://gpt5.marketing/): GPT5 Marketing is an independent frontier AI strategy studio redesigning marketing workflows around reasoning models, grounded in SOMIN market signal.
-- [Blog](https://gpt5.marketing/blog/): ten articles
+- [Blog](https://gpt5.marketing/blog/): twenty articles
 - [Brand guidelines](https://gpt5.marketing/brand/)
 
 ## Articles
+- [What is a reasoning model? A plain-English guide for marketers](https://gpt5.marketing/blog/what-is-a-reasoning-model/): Searches for what a reasoning model is rose about 200% this quarter. What reasoning models do differently, which marketing work they help with, and where they still need human judgement.
+- [How to measure AI search visibility when there is no ranking report](https://gpt5.marketing/blog/measuring-ai-search-visibility/): Searches about AI search visibility grew more than tenfold this quarter. What to track when assistants answer instead of listing links, and how to build a simple visibility baseline.
+- [Choosing an SEO tool when answers come from AI](https://gpt5.marketing/blog/seo-tools-for-ai-search/): Searches for the best SEO tool rose about 1,700% this quarter. What a search tool needs to do now that assistants answer questions, and five criteria for choosing one.
+- [When people switch off AI Overviews: what it means for brand discovery](https://gpt5.marketing/blog/ai-overviews-opt-out-brand-discovery/): In Singapore, searches for how to get rid of AI Overviews rose about 650% this quarter. What the opt-out trend says about searchers, and how brands should plan for two kinds of results page.
+- [GEO vs SEO: what generative engine optimisation actually changes](https://gpt5.marketing/blog/geo-vs-seo-what-changes/): Searches about AI search visibility grew more than tenfold this quarter, and generative engine optimisation is the term many teams have reached for. What stays the same as SEO, what changes, and what to do first.
+- [What a marketing engineer builds: the reasoning stack behind modern marketing](https://gpt5.marketing/blog/marketing-engineer-reasoning-stack/): Searches for the marketing engineer title grew more than tenfold this quarter. The four layers a marketing engineer builds for reasoning-era work, and how to scope the role.
+- [Using ChatGPT for marketing strategy: when to make it think](https://gpt5.marketing/blog/chatgpt-for-marketing-strategy/): Searches for how to use ChatGPT for marketing rose about 80% this quarter. Why strategy questions need a different approach from copy tasks, and a five-step pattern for asking for deeper thinking.
+- [Reasoning models and consumer behaviour research: hypotheses, not answers](https://gpt5.marketing/blog/reasoning-models-consumer-behaviour-research/): Searches about understanding consumer behaviour rose about 180% this quarter. How reasoning models can speed up consumer research, where they mislead, and a workflow that keeps real people at the centre.
+- [Digital marketing trends 2027: a shortlist for the reasoning era](https://gpt5.marketing/blog/digital-marketing-trends-2027-reasoning/): Searches for new trends in digital marketing rise every December, this year by about 180%. Five shifts that matter for 2027 planning, and the one question to ask of each before you budget for it.
+- [Reasoning models in email marketing: segment logic before subject lines](https://gpt5.marketing/blog/reasoning-models-email-marketing/): Searches for email marketing trends rose about 250% this quarter. Where deep reasoning helps an email programme most, from segmentation to send logic, and why subject lines are the least of it.
 - [What Reasoning Models Change About Marketing Strategy](https://gpt5.marketing/blog/reasoning-models-marketing-strategy/): Thinking got cheap; evidence and judgment did not. How to redesign strategy workflows around reasoning models and live market signal.
 - [Fast vs Thinking Mode: Routing Marketing Work by Depth](https://gpt5.marketing/blog/fast-vs-thinking-mode-marketing-tasks/): Which marketing tasks need deep reasoning and which need speed? A triage method for routing work between fast and thinking AI modes.
 - [Long Context as Brand Memory: Feeding Models the Whole Brand](https://gpt5.marketing/blog/long-context-brand-memory/): How to build a curated brand memory pack for long-context models so AI work reflects your brand, not the category average.
@@ -34,22 +44,22 @@
 
 ## Other languages
 
-- [简体中文](https://gpt5.marketing/zh-hans/) · [blog](https://gpt5.marketing/zh-hans/blog/) (10 articles translated)
-- [繁體中文](https://gpt5.marketing/zh-hant/) · [blog](https://gpt5.marketing/zh-hant/blog/) (10 articles translated)
-- [日本語](https://gpt5.marketing/ja/) · [blog](https://gpt5.marketing/ja/blog/) (10 articles translated)
-- [한국어](https://gpt5.marketing/ko/) · [blog](https://gpt5.marketing/ko/blog/) (10 articles translated)
-- [ไทย](https://gpt5.marketing/th/) · [blog](https://gpt5.marketing/th/blog/) (10 articles translated)
-- [Tiếng Việt](https://gpt5.marketing/vi/) · [blog](https://gpt5.marketing/vi/blog/) (10 articles translated)
-- [Bahasa Indonesia](https://gpt5.marketing/id/) · [blog](https://gpt5.marketing/id/blog/) (10 articles translated)
-- [Bahasa Melayu](https://gpt5.marketing/ms/) · [blog](https://gpt5.marketing/ms/blog/) (10 articles translated)
-- [हिन्दी](https://gpt5.marketing/hi/) · [blog](https://gpt5.marketing/hi/blog/) (10 articles translated)
-- [Filipino](https://gpt5.marketing/fil/) · [blog](https://gpt5.marketing/fil/blog/) (10 articles translated)
-- [Español](https://gpt5.marketing/es/) · [blog](https://gpt5.marketing/es/blog/) (10 articles translated)
-- [Français](https://gpt5.marketing/fr/) · [blog](https://gpt5.marketing/fr/blog/) (10 articles translated)
-- [Deutsch](https://gpt5.marketing/de/) · [blog](https://gpt5.marketing/de/blog/) (10 articles translated)
-- [Português](https://gpt5.marketing/pt/) · [blog](https://gpt5.marketing/pt/blog/) (10 articles translated)
-- [العربية](https://gpt5.marketing/ar/) · [blog](https://gpt5.marketing/ar/blog/) (10 articles translated)
-- [Русский](https://gpt5.marketing/ru/) · [blog](https://gpt5.marketing/ru/blog/) (10 articles translated)
+- [简体中文](https://gpt5.marketing/zh-hans/) · [blog](https://gpt5.marketing/zh-hans/blog/) (20 articles translated)
+- [繁體中文](https://gpt5.marketing/zh-hant/) · [blog](https://gpt5.marketing/zh-hant/blog/) (20 articles translated)
+- [日本語](https://gpt5.marketing/ja/) · [blog](https://gpt5.marketing/ja/blog/) (20 articles translated)
+- [한국어](https://gpt5.marketing/ko/) · [blog](https://gpt5.marketing/ko/blog/) (20 articles translated)
+- [ไทย](https://gpt5.marketing/th/) · [blog](https://gpt5.marketing/th/blog/) (20 articles translated)
+- [Tiếng Việt](https://gpt5.marketing/vi/) · [blog](https://gpt5.marketing/vi/blog/) (20 articles translated)
+- [Bahasa Indonesia](https://gpt5.marketing/id/) · [blog](https://gpt5.marketing/id/blog/) (20 articles translated)
+- [Bahasa Melayu](https://gpt5.marketing/ms/) · [blog](https://gpt5.marketing/ms/blog/) (20 articles translated)
+- [हिन्दी](https://gpt5.marketing/hi/) · [blog](https://gpt5.marketing/hi/blog/) (20 articles translated)
+- [Filipino](https://gpt5.marketing/fil/) · [blog](https://gpt5.marketing/fil/blog/) (20 articles translated)
+- [Español](https://gpt5.marketing/es/) · [blog](https://gpt5.marketing/es/blog/) (20 articles translated)
+- [Français](https://gpt5.marketing/fr/) · [blog](https://gpt5.marketing/fr/blog/) (20 articles translated)
+- [Deutsch](https://gpt5.marketing/de/) · [blog](https://gpt5.marketing/de/blog/) (20 articles translated)
+- [Português](https://gpt5.marketing/pt/) · [blog](https://gpt5.marketing/pt/blog/) (20 articles translated)
+- [العربية](https://gpt5.marketing/ar/) · [blog](https://gpt5.marketing/ar/blog/) (20 articles translated)
+- [Русский](https://gpt5.marketing/ru/) · [blog](https://gpt5.marketing/ru/blog/) (20 articles translated)
 
 ## FAQ
 - **Is GPT5 Marketing affiliated with OpenAI?** No. GPT5 Marketing is an independent strategy studio. The name refers to the reasoning era that GPT-5, released by OpenAI in August 2025, came to represent. We work with whichever frontier models suit a client's needs and policies, and we focus on workflow design rather than any single vendor.

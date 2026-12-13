@@ -1,11 +1,11 @@
 {
 "/ar/": [
-"2851730cb6",
-"2026-11-08"
+"843d7d57ec",
+"2026-12-13"
 ],
 "/ar/blog/": [
-"4dd74b40cc",
-"2026-11-08"
+"6e5377ec43",
+"2026-12-13"
 ],
 "/ar/blog/agentic-research-workflows-marketing/": [
 "184ea95ec1",
@@ -15,9 +15,21 @@
 "e96d0d0345",
 "2026-11-08"
 ],
+"/ar/blog/ai-overviews-opt-out-brand-discovery/": [
+"f66ccec6c7",
+"2026-12-13"
+],
 "/ar/blog/ai-that-challenges-not-flatters/": [
 "00f41aa22c",
 "2026-11-08"
+],
+"/ar/blog/chatgpt-for-marketing-strategy/": [
+"391419467b",
+"2026-12-13"
+],
+"/ar/blog/digital-marketing-trends-2027-reasoning/": [
+"89518f8751",
+"2026-12-13"
 ],
 "/ar/blog/evidence-layer-reasoning-models-market-signal/": [
 "83c10990e7",
@@ -27,17 +39,37 @@
 "d9b246e29a",
 "2026-11-08"
 ],
+"/ar/blog/geo-vs-seo-what-changes/": [
+"6bd47e948c",
+"2026-12-13"
+],
 "/ar/blog/long-context-brand-memory/": [
 "4fc20ec1cb",
 "2026-11-08"
+],
+"/ar/blog/marketing-engineer-reasoning-stack/": [
+"c7b32a1c76",
+"2026-12-13"
+],
+"/ar/blog/measuring-ai-search-visibility/": [
+"e79ef78dc3",
+"2026-12-13"
 ],
 "/ar/blog/reasoning-era-marketing-team-design/": [
 "a3d661d40e",
 "2026-11-08"
 ],
+"/ar/blog/reasoning-models-consumer-behaviour-research/": [
+"9f9743f122",
+"2026-12-13"
+],
 "/ar/blog/reasoning-models-creative-development/": [
 "890240eeed",
 "2026-11-08"
+],
+"/ar/blog/reasoning-models-email-marketing/": [
+"c550cc50c1",
+"2026-12-13"
 ],
 "/ar/blog/reasoning-models-marketing-measurement/": [
 "51aab9de34",
@@ -47,13 +79,21 @@
 "d36c07b3c4",
 "2026-11-08"
 ],
+"/ar/blog/seo-tools-for-ai-search/": [
+"7c22f6ae55",
+"2026-12-13"
+],
+"/ar/blog/what-is-a-reasoning-model/": [
+"5656a2a39e",
+"2026-12-13"
+],
 "/de/": [
-"eb3a2e859f",
-"2026-11-08"
+"f123a48c8f",
+"2026-12-13"
 ],
 "/de/blog/": [
-"b141dbd2aa",
-"2026-11-08"
+"1a9c5c4822",
+"2026-12-13"
 ],
 "/de/blog/agentic-research-workflows-marketing/": [
 "a32d3df028",
@@ -63,9 +103,21 @@
 "7243a71a26",
 "2026-11-08"
 ],
+"/de/blog/ai-overviews-opt-out-brand-discovery/": [
+"cc044d2a44",
+"2026-12-13"
+],
 "/de/blog/ai-that-challenges-not-flatters/": [
 "c33bd40a6b",
 "2026-11-08"
+],
+"/de/blog/chatgpt-for-marketing-strategy/": [
+"cca31d8b9b",
+"2026-12-13"
+],
+"/de/blog/digital-marketing-trends-2027-reasoning/": [
+"452e16b58d",
+"2026-12-13"
 ],
 "/de/blog/evidence-layer-reasoning-models-market-signal/": [
 "214f5cefdc",
@@ -75,17 +127,37 @@
 "1df1434fdd",
 "2026-11-08"
 ],
+"/de/blog/geo-vs-seo-what-changes/": [
+"e136eaeeb2",
+"2026-12-13"
+],
 "/de/blog/long-context-brand-memory/": [
 "cbf47a883c",
 "2026-11-08"
+],
+"/de/blog/marketing-engineer-reasoning-stack/": [
+"01b58bca62",
+"2026-12-13"
+],
+"/de/blog/measuring-ai-search-visibility/": [
+"b1e2309600",
+"2026-12-13"
 ],
 "/de/blog/reasoning-era-marketing-team-design/": [
 "a65384b3f9",
 "2026-11-08"
 ],
+"/de/blog/reasoning-models-consumer-behaviour-research/": [
+"9c224de155",
+"2026-12-13"
+],
 "/de/blog/reasoning-models-creative-development/": [
 "f89265bde8",
 "2026-11-08"
+],
+"/de/blog/reasoning-models-email-marketing/": [
+"247281006d",
+"2026-12-13"
 ],
 "/de/blog/reasoning-models-marketing-measurement/": [
 "908316b518",
@@ -95,13 +167,21 @@
 "22ed0bc767",
 "2026-11-08"
 ],
+"/de/blog/seo-tools-for-ai-search/": [
+"9e53867da8",
+"2026-12-13"
+],
+"/de/blog/what-is-a-reasoning-model/": [
+"0fe345c455",
+"2026-12-13"
+],
 "/es/": [
-"4d84204ba3",
-"2026-11-08"
+"b73e74794c",
+"2026-12-13"
 ],
 "/es/blog/": [
-"93296a29bb",
-"2026-11-08"
+"726d1786a7",
+"2026-12-13"
 ],
 "/es/blog/agentic-research-workflows-marketing/": [
 "186a29f95e",
@@ -111,9 +191,21 @@
 "51d2226f33",
 "2026-11-08"
 ],
+"/es/blog/ai-overviews-opt-out-brand-discovery/": [
+"c979e9a9bf",
+"2026-12-13"
+],
 "/es/blog/ai-that-challenges-not-flatters/": [
 "41ee9eeb63",
 "2026-11-08"
+],
+"/es/blog/chatgpt-for-marketing-strategy/": [
+"ba974715f1",
+"2026-12-13"
+],
+"/es/blog/digital-marketing-trends-2027-reasoning/": [
+"dd560ab929",
+"2026-12-13"
 ],
 "/es/blog/evidence-layer-reasoning-models-market-signal/": [
 "cd19387c8c",
@@ -123,17 +215,37 @@
 "fffe2df810",
 "2026-11-08"
 ],
+"/es/blog/geo-vs-seo-what-changes/": [
+"07f09b5fcc",
+"2026-12-13"
+],
 "/es/blog/long-context-brand-memory/": [
 "25fa1f441d",
 "2026-11-08"
+],
+"/es/blog/marketing-engineer-reasoning-stack/": [
+"1fe6f6d5ce",
+"2026-12-13"
+],
+"/es/blog/measuring-ai-search-visibility/": [
+"0a3d83d343",
+"2026-12-13"
 ],
 "/es/blog/reasoning-era-marketing-team-design/": [
 "603b32ed66",
 "2026-11-08"
 ],
+"/es/blog/reasoning-models-consumer-behaviour-research/": [
+"858560bb35",
+"2026-12-13"
+],
 "/es/blog/reasoning-models-creative-development/": [
 "0774cd16cf",
 "2026-11-08"
+],
+"/es/blog/reasoning-models-email-marketing/": [
+"0431665ba6",
+"2026-12-13"
 ],
 "/es/blog/reasoning-models-marketing-measurement/": [
 "6ac4db5b71",
@@ -143,13 +255,21 @@
 "3f7b15c525",
 "2026-11-08"
 ],
+"/es/blog/seo-tools-for-ai-search/": [
+"e211b5e387",
+"2026-12-13"
+],
+"/es/blog/what-is-a-reasoning-model/": [
+"6f5e0ae566",
+"2026-12-13"
+],
 "/fil/": [
-"9d4a3ec9c8",
-"2026-11-08"
+"40288a5c1b",
+"2026-12-13"
 ],
 "/fil/blog/": [
-"8d8a0b943d",
-"2026-11-08"
+"1d6fa9bb05",
+"2026-12-13"
 ],
 "/fil/blog/agentic-research-workflows-marketing/": [
 "a6120d03b7",
@@ -159,9 +279,21 @@
 "b4a7a06b87",
 "2026-11-08"
 ],
+"/fil/blog/ai-overviews-opt-out-brand-discovery/": [
+"058ab46439",
+"2026-12-13"
+],
 "/fil/blog/ai-that-challenges-not-flatters/": [
 "7b6bd88a33",
 "2026-11-08"
+],
+"/fil/blog/chatgpt-for-marketing-strategy/": [
+"b2bc367353",
+"2026-12-13"
+],
+"/fil/blog/digital-marketing-trends-2027-reasoning/": [
+"e91c95284a",
+"2026-12-13"
 ],
 "/fil/blog/evidence-layer-reasoning-models-market-signal/": [
 "166b35393e",
@@ -171,17 +303,37 @@
 "0809185636",
 "2026-11-08"
 ],
+"/fil/blog/geo-vs-seo-what-changes/": [
+"b002de6157",
+"2026-12-13"
+],
 "/fil/blog/long-context-brand-memory/": [
 "86684b710c",
 "2026-11-08"
+],
+"/fil/blog/marketing-engineer-reasoning-stack/": [
+"fe528420f8",
+"2026-12-13"
+],
+"/fil/blog/measuring-ai-search-visibility/": [
+"122556daf7",
+"2026-12-13"
 ],
 "/fil/blog/reasoning-era-marketing-team-design/": [
 "1a8a700da5",
 "2026-11-08"
 ],
+"/fil/blog/reasoning-models-consumer-behaviour-research/": [
+"38e6ba4056",
+"2026-12-13"
+],
 "/fil/blog/reasoning-models-creative-development/": [
 "d1a40dbfd5",
 "2026-11-08"
+],
+"/fil/blog/reasoning-models-email-marketing/": [
+"bf2685dde1",
+"2026-12-13"
 ],
 "/fil/blog/reasoning-models-marketing-measurement/": [
 "5fa6f2d159",
@@ -191,13 +343,21 @@
 "6b057f20aa",
 "2026-11-08"
 ],
+"/fil/blog/seo-tools-for-ai-search/": [
+"53174535f9",
+"2026-12-13"
+],
+"/fil/blog/what-is-a-reasoning-model/": [
+"b327151f42",
+"2026-12-13"
+],
 "/fr/": [
-"198ecf7bd2",
-"2026-11-08"
+"c9e19cb7e3",
+"2026-12-13"
 ],
 "/fr/blog/": [
-"2f193a028e",
-"2026-11-08"
+"d94aa9ef19",
+"2026-12-13"
 ],
 "/fr/blog/agentic-research-workflows-marketing/": [
 "1ed0e28978",
@@ -207,9 +367,21 @@
 "a536a5db25",
 "2026-11-08"
 ],
+"/fr/blog/ai-overviews-opt-out-brand-discovery/": [
+"eeee554731",
+"2026-12-13"
+],
 "/fr/blog/ai-that-challenges-not-flatters/": [
 "88caa43a92",
 "2026-11-08"
+],
+"/fr/blog/chatgpt-for-marketing-strategy/": [
+"a8a480f79e",
+"2026-12-13"
+],
+"/fr/blog/digital-marketing-trends-2027-reasoning/": [
+"f654e95f8d",
+"2026-12-13"
 ],
 "/fr/blog/evidence-layer-reasoning-models-market-signal/": [
 "f3b25e17c4",
@@ -219,17 +391,37 @@
 "82eabbaeed",
 "2026-11-08"
 ],
+"/fr/blog/geo-vs-seo-what-changes/": [
+"1362238221",
+"2026-12-13"
+],
 "/fr/blog/long-context-brand-memory/": [
 "5d85ba1681",
 "2026-11-08"
+],
+"/fr/blog/marketing-engineer-reasoning-stack/": [
+"376ec7d0ff",
+"2026-12-13"
+],
+"/fr/blog/measuring-ai-search-visibility/": [
+"0daf1f2f17",
+"2026-12-13"
 ],
 "/fr/blog/reasoning-era-marketing-team-design/": [
 "62a18d1c83",
 "2026-11-08"
 ],
+"/fr/blog/reasoning-models-consumer-behaviour-research/": [
+"eff84377a3",
+"2026-12-13"
+],
 "/fr/blog/reasoning-models-creative-development/": [
 "6be90b8c00",
 "2026-11-08"
+],
+"/fr/blog/reasoning-models-email-marketing/": [
+"884e3f4f1a",
+"2026-12-13"
 ],
 "/fr/blog/reasoning-models-marketing-measurement/": [
 "6b91bf5665",
@@ -239,13 +431,21 @@
 "9e4e984315",
 "2026-11-08"
 ],
+"/fr/blog/seo-tools-for-ai-search/": [
+"0eb3221728",
+"2026-12-13"
+],
+"/fr/blog/what-is-a-reasoning-model/": [
+"4470a00dc6",
+"2026-12-13"
+],
 "/hi/": [
-"ccb03c5548",
-"2026-11-08"
+"1fefb30bd0",
+"2026-12-13"
 ],
 "/hi/blog/": [
-"e268f54271",
-"2026-11-08"
+"86e8022a95",
+"2026-12-13"
 ],
 "/hi/blog/agentic-research-workflows-marketing/": [
 "5e95f696c3",
@@ -255,9 +455,21 @@
 "1373411f88",
 "2026-11-08"
 ],
+"/hi/blog/ai-overviews-opt-out-brand-discovery/": [
+"3bb717dd0a",
+"2026-12-13"
+],
 "/hi/blog/ai-that-challenges-not-flatters/": [
 "c96617d7ca",
 "2026-11-08"
+],
+"/hi/blog/chatgpt-for-marketing-strategy/": [
+"aa0a0deefb",
+"2026-12-13"
+],
+"/hi/blog/digital-marketing-trends-2027-reasoning/": [
+"f788f8f25e",
+"2026-12-13"
 ],
 "/hi/blog/evidence-layer-reasoning-models-market-signal/": [
 "054d553402",
@@ -267,17 +479,37 @@
 "c2d5ff2d02",
 "2026-11-08"
 ],
+"/hi/blog/geo-vs-seo-what-changes/": [
+"85baada780",
+"2026-12-13"
+],
 "/hi/blog/long-context-brand-memory/": [
 "2fd4c68ce1",
 "2026-11-08"
+],
+"/hi/blog/marketing-engineer-reasoning-stack/": [
+"c2b7fd3fb8",
+"2026-12-13"
+],
+"/hi/blog/measuring-ai-search-visibility/": [
+"af3a6250cb",
+"2026-12-13"
 ],
 "/hi/blog/reasoning-era-marketing-team-design/": [
 "1c5f278cb0",
 "2026-11-08"
 ],
+"/hi/blog/reasoning-models-consumer-behaviour-research/": [
+"a0b3188193",
+"2026-12-13"
+],
 "/hi/blog/reasoning-models-creative-development/": [
 "2bf2452fab",
 "2026-11-08"
+],
+"/hi/blog/reasoning-models-email-marketing/": [
+"d6dedba8cd",
+"2026-12-13"
 ],
 "/hi/blog/reasoning-models-marketing-measurement/": [
 "e40eafb0eb",
@@ -287,13 +519,21 @@
 "828764befc",
 "2026-11-08"
 ],
+"/hi/blog/seo-tools-for-ai-search/": [
+"ef85bdf55f",
+"2026-12-13"
+],
+"/hi/blog/what-is-a-reasoning-model/": [
+"91416c9564",
+"2026-12-13"
+],
 "/id/": [
-"9e57ad74dc",
-"2026-11-08"
+"b6441b061e",
+"2026-12-13"
 ],
 "/id/blog/": [
-"09dabe9d16",
-"2026-11-08"
+"f2fb9a5481",
+"2026-12-13"
 ],
 "/id/blog/agentic-research-workflows-marketing/": [
 "42b7d0fa3c",
@@ -303,9 +543,21 @@
 "2082b527f3",
 "2026-11-08"
 ],
+"/id/blog/ai-overviews-opt-out-brand-discovery/": [
+"a19e271915",
+"2026-12-13"
+],
 "/id/blog/ai-that-challenges-not-flatters/": [
 "b408b698e4",
 "2026-11-08"
+],
+"/id/blog/chatgpt-for-marketing-strategy/": [
+"f46deade22",
+"2026-12-13"
+],
+"/id/blog/digital-marketing-trends-2027-reasoning/": [
+"3941077c50",
+"2026-12-13"
 ],
 "/id/blog/evidence-layer-reasoning-models-market-signal/": [
 "b94200af0b",
@@ -315,17 +567,37 @@
 "12175dd19e",
 "2026-11-08"
 ],
+"/id/blog/geo-vs-seo-what-changes/": [
+"7fca6ec3f7",
+"2026-12-13"
+],
 "/id/blog/long-context-brand-memory/": [
 "477396ed98",
 "2026-11-08"
+],
+"/id/blog/marketing-engineer-reasoning-stack/": [
+"dcd85b7262",
+"2026-12-13"
+],
+"/id/blog/measuring-ai-search-visibility/": [
+"42e245312f",
+"2026-12-13"
 ],
 "/id/blog/reasoning-era-marketing-team-design/": [
 "a4b363a28c",
 "2026-11-08"
 ],
+"/id/blog/reasoning-models-consumer-behaviour-research/": [
+"8981af5774",
+"2026-12-13"
+],
 "/id/blog/reasoning-models-creative-development/": [
 "a633fb766c",
 "2026-11-08"
+],
+"/id/blog/reasoning-models-email-marketing/": [
+"9c0d70e4aa",
+"2026-12-13"
 ],
 "/id/blog/reasoning-models-marketing-measurement/": [
 "f5a89dabed",
@@ -335,13 +607,21 @@
 "3e678c2c7e",
 "2026-11-08"
 ],
+"/id/blog/seo-tools-for-ai-search/": [
+"01b96e6b67",
+"2026-12-13"
+],
+"/id/blog/what-is-a-reasoning-model/": [
+"fdbdb370df",
+"2026-12-13"
+],
 "/ja/": [
-"fa7373a131",
-"2026-11-08"
+"b91eb2f5be",
+"2026-12-13"
 ],
 "/ja/blog/": [
-"0d5db6e9f2",
-"2026-11-08"
+"aaee237f83",
+"2026-12-13"
 ],
 "/ja/blog/agentic-research-workflows-marketing/": [
 "657122e45a",
@@ -351,9 +631,21 @@
 "ddf29b1829",
 "2026-11-08"
 ],
+"/ja/blog/ai-overviews-opt-out-brand-discovery/": [
+"d89313cff9",
+"2026-12-13"
+],
 "/ja/blog/ai-that-challenges-not-flatters/": [
 "4b774bd7ee",
 "2026-11-08"
+],
+"/ja/blog/chatgpt-for-marketing-strategy/": [
+"8e984c845d",
+"2026-12-13"
+],
+"/ja/blog/digital-marketing-trends-2027-reasoning/": [
+"3aeae088fe",
+"2026-12-13"
 ],
 "/ja/blog/evidence-layer-reasoning-models-market-signal/": [
 "8bafb3c4a3",
@@ -363,17 +655,37 @@
 "ea49ad2256",
 "2026-11-08"
 ],
+"/ja/blog/geo-vs-seo-what-changes/": [
+"92c8116bf8",
+"2026-12-13"
+],
 "/ja/blog/long-context-brand-memory/": [
 "d574221993",
 "2026-11-08"
+],
+"/ja/blog/marketing-engineer-reasoning-stack/": [
+"176075af4a",
+"2026-12-13"
+],
+"/ja/blog/measuring-ai-search-visibility/": [
+"fdf9eb3f40",
+"2026-12-13"
 ],
 "/ja/blog/reasoning-era-marketing-team-design/": [
 "2e4f76f173",
 "2026-11-08"
 ],
+"/ja/blog/reasoning-models-consumer-behaviour-research/": [
+"40d72862d9",
+"2026-12-13"
+],
 "/ja/blog/reasoning-models-creative-development/": [
 "8ccc115fac",
 "2026-11-08"
+],
+"/ja/blog/reasoning-models-email-marketing/": [
+"c5d133d980",
+"2026-12-13"
 ],
 "/ja/blog/reasoning-models-marketing-measurement/": [
 "c2c1cd8693",
@@ -383,13 +695,21 @@
 "cb3002bf2b",
 "2026-11-08"
 ],
+"/ja/blog/seo-tools-for-ai-search/": [
+"4a232d076f",
+"2026-12-13"
+],
+"/ja/blog/what-is-a-reasoning-model/": [
+"bc34898a86",
+"2026-12-13"
+],
 "/ko/": [
-"b1eae3bb4c",
-"2026-11-08"
+"9ac834bc44",
+"2026-12-13"
 ],
 "/ko/blog/": [
-"3c1caf90ff",
-"2026-11-08"
+"074034aa34",
+"2026-12-13"
 ],
 "/ko/blog/agentic-research-workflows-marketing/": [
 "b3f4571cda",
@@ -399,9 +719,21 @@
 "4203f43ba6",
 "2026-11-08"
 ],
+"/ko/blog/ai-overviews-opt-out-brand-discovery/": [
+"bedca3f463",
+"2026-12-13"
+],
 "/ko/blog/ai-that-challenges-not-flatters/": [
 "eb566d15ec",
 "2026-11-08"
+],
+"/ko/blog/chatgpt-for-marketing-strategy/": [
+"a5dddcf9d1",
+"2026-12-13"
+],
+"/ko/blog/digital-marketing-trends-2027-reasoning/": [
+"a54f53f422",
+"2026-12-13"
 ],
 "/ko/blog/evidence-layer-reasoning-models-market-signal/": [
 "4f584797ad",
@@ -411,17 +743,37 @@
 "90f8f27ffa",
 "2026-11-08"
 ],
+"/ko/blog/geo-vs-seo-what-changes/": [
+"f8eebe45a6",
+"2026-12-13"
+],
 "/ko/blog/long-context-brand-memory/": [
 "e72e7a3a4c",
 "2026-11-08"
+],
+"/ko/blog/marketing-engineer-reasoning-stack/": [
+"4bbdbb3fe6",
+"2026-12-13"
+],
+"/ko/blog/measuring-ai-search-visibility/": [
+"996bf96871",
+"2026-12-13"
 ],
 "/ko/blog/reasoning-era-marketing-team-design/": [
 "706acd9fb7",
 "2026-11-08"
 ],
+"/ko/blog/reasoning-models-consumer-behaviour-research/": [
+"feebddfcd7",
+"2026-12-13"
+],
 "/ko/blog/reasoning-models-creative-development/": [
 "281a55340d",
 "2026-11-08"
+],
+"/ko/blog/reasoning-models-email-marketing/": [
+"9e0325367b",
+"2026-12-13"
 ],
 "/ko/blog/reasoning-models-marketing-measurement/": [
 "c4ca14f049",
@@ -431,13 +783,21 @@
 "4e5e0b1550",
 "2026-11-08"
 ],
+"/ko/blog/seo-tools-for-ai-search/": [
+"cf73b83ec7",
+"2026-12-13"
+],
+"/ko/blog/what-is-a-reasoning-model/": [
+"b6e33f614e",
+"2026-12-13"
+],
 "/ms/": [
-"4166463368",
-"2026-11-08"
+"265df96d91",
+"2026-12-13"
 ],
 "/ms/blog/": [
-"6c84b2505c",
-"2026-11-08"
+"7069494883",
+"2026-12-13"
 ],
 "/ms/blog/agentic-research-workflows-marketing/": [
 "a36cfaee77",
@@ -447,9 +807,21 @@
 "4e17d148c6",
 "2026-11-08"
 ],
+"/ms/blog/ai-overviews-opt-out-brand-discovery/": [
+"327bbbee9b",
+"2026-12-13"
+],
 "/ms/blog/ai-that-challenges-not-flatters/": [
 "2c3c31f152",
 "2026-11-08"
+],
+"/ms/blog/chatgpt-for-marketing-strategy/": [
+"026a2ccc06",
+"2026-12-13"
+],
+"/ms/blog/digital-marketing-trends-2027-reasoning/": [
+"8fbcb4d63f",
+"2026-12-13"
 ],
 "/ms/blog/evidence-layer-reasoning-models-market-signal/": [
 "3adaf6c199",
@@ -459,17 +831,37 @@
 "8c232142ee",
 "2026-11-08"
 ],
+"/ms/blog/geo-vs-seo-what-changes/": [
+"e31b0e133c",
+"2026-12-13"
+],
 "/ms/blog/long-context-brand-memory/": [
 "4fa1479451",
 "2026-11-08"
+],
+"/ms/blog/marketing-engineer-reasoning-stack/": [
+"8654e2a8b0",
+"2026-12-13"
+],
+"/ms/blog/measuring-ai-search-visibility/": [
+"5847c5b524",
+"2026-12-13"
 ],
 "/ms/blog/reasoning-era-marketing-team-design/": [
 "2c3b53150d",
 "2026-11-08"
 ],
+"/ms/blog/reasoning-models-consumer-behaviour-research/": [
+"dc2c5aa9c1",
+"2026-12-13"
+],
 "/ms/blog/reasoning-models-creative-development/": [
 "b973c868d4",
 "2026-11-08"
+],
+"/ms/blog/reasoning-models-email-marketing/": [
+"7431f1702d",
+"2026-12-13"
 ],
 "/ms/blog/reasoning-models-marketing-measurement/": [
 "52c5cb2514",
@@ -479,13 +871,21 @@
 "2016427016",
 "2026-11-08"
 ],
+"/ms/blog/seo-tools-for-ai-search/": [
+"b921e4195f",
+"2026-12-13"
+],
+"/ms/blog/what-is-a-reasoning-model/": [
+"b3658650f6",
+"2026-12-13"
+],
 "/pt/": [
-"48b51b05e1",
-"2026-11-08"
+"f09dbd2fa4",
+"2026-12-13"
 ],
 "/pt/blog/": [
-"ffaea92c75",
-"2026-11-08"
+"8c35df450b",
+"2026-12-13"
 ],
 "/pt/blog/agentic-research-workflows-marketing/": [
 "46c429ee8a",
@@ -495,9 +895,21 @@
 "e011011e55",
 "2026-11-08"
 ],
+"/pt/blog/ai-overviews-opt-out-brand-discovery/": [
+"89e5aab33a",
+"2026-12-13"
+],
 "/pt/blog/ai-that-challenges-not-flatters/": [
 "3ed13a1563",
 "2026-11-08"
+],
+"/pt/blog/chatgpt-for-marketing-strategy/": [
+"10259c55af",
+"2026-12-13"
+],
+"/pt/blog/digital-marketing-trends-2027-reasoning/": [
+"882b348414",
+"2026-12-13"
 ],
 "/pt/blog/evidence-layer-reasoning-models-market-signal/": [
 "50288fd608",
@@ -507,17 +919,37 @@
 "3dec77187e",
 "2026-11-08"
 ],
+"/pt/blog/geo-vs-seo-what-changes/": [
+"f2ba9a631f",
+"2026-12-13"
+],
 "/pt/blog/long-context-brand-memory/": [
 "62f39ac600",
 "2026-11-08"
+],
+"/pt/blog/marketing-engineer-reasoning-stack/": [
+"c6458a30e2",
+"2026-12-13"
+],
+"/pt/blog/measuring-ai-search-visibility/": [
+"df03be0428",
+"2026-12-13"
 ],
 "/pt/blog/reasoning-era-marketing-team-design/": [
 "8342094c23",
 "2026-11-08"
 ],
+"/pt/blog/reasoning-models-consumer-behaviour-research/": [
+"ed87d94539",
+"2026-12-13"
+],
 "/pt/blog/reasoning-models-creative-development/": [
 "46329f4fc0",
 "2026-11-08"
+],
+"/pt/blog/reasoning-models-email-marketing/": [
+"1dab87fb47",
+"2026-12-13"
 ],
 "/pt/blog/reasoning-models-marketing-measurement/": [
 "e6e7d7310b",
@@ -527,13 +959,21 @@
 "400b81a401",
 "2026-11-08"
 ],
+"/pt/blog/seo-tools-for-ai-search/": [
+"5ba1948d02",
+"2026-12-13"
+],
+"/pt/blog/what-is-a-reasoning-model/": [
+"e266066d97",
+"2026-12-13"
+],
 "/ru/": [
-"387e04d298",
-"2026-11-08"
+"76fc6554cd",
+"2026-12-13"
 ],
 "/ru/blog/": [
-"271a751ba4",
-"2026-11-08"
+"e8ae2a7561",
+"2026-12-13"
 ],
 "/ru/blog/agentic-research-workflows-marketing/": [
 "cffd210c61",
@@ -543,9 +983,21 @@
 "1dc1ad24aa",
 "2026-11-08"
 ],
+"/ru/blog/ai-overviews-opt-out-brand-discovery/": [
+"fa599704f9",
+"2026-12-13"
+],
 "/ru/blog/ai-that-challenges-not-flatters/": [
 "9e46fceb9a",
 "2026-11-08"
+],
+"/ru/blog/chatgpt-for-marketing-strategy/": [
+"ec18e930b8",
+"2026-12-13"
+],
+"/ru/blog/digital-marketing-trends-2027-reasoning/": [
+"1e481f9f3b",
+"2026-12-13"
 ],
 "/ru/blog/evidence-layer-reasoning-models-market-signal/": [
 "ae4b8c9e52",
@@ -555,17 +1007,37 @@
 "5981193d54",
 "2026-11-08"
 ],
+"/ru/blog/geo-vs-seo-what-changes/": [
+"1ec36f43c9",
+"2026-12-13"
+],
 "/ru/blog/long-context-brand-memory/": [
 "92d0ee53a5",
 "2026-11-08"
+],
+"/ru/blog/marketing-engineer-reasoning-stack/": [
+"2bb78ba4f7",
+"2026-12-13"
+],
+"/ru/blog/measuring-ai-search-visibility/": [
+"39f94b5129",
+"2026-12-13"
 ],
 "/ru/blog/reasoning-era-marketing-team-design/": [
 "4a2f0e7be3",
 "2026-11-08"
 ],
+"/ru/blog/reasoning-models-consumer-behaviour-research/": [
+"47bf47fd69",
+"2026-12-13"
+],
 "/ru/blog/reasoning-models-creative-development/": [
 "8de7b55f39",
 "2026-11-08"
+],
+"/ru/blog/reasoning-models-email-marketing/": [
+"d11e726ccb",
+"2026-12-13"
 ],
 "/ru/blog/reasoning-models-marketing-measurement/": [
 "d9cdd006b8",
@@ -575,13 +1047,21 @@
 "1291c6c7f3",
 "2026-11-08"
 ],
+"/ru/blog/seo-tools-for-ai-search/": [
+"1b60f766ca",
+"2026-12-13"
+],
+"/ru/blog/what-is-a-reasoning-model/": [
+"b5ce19cefe",
+"2026-12-13"
+],
 "/th/": [
-"1315cbf1e6",
-"2026-11-08"
+"0423caba7b",
+"2026-12-13"
 ],
 "/th/blog/": [
-"069cb57d15",
-"2026-11-08"
+"ecbb928c71",
+"2026-12-13"
 ],
 "/th/blog/agentic-research-workflows-marketing/": [
 "12c2216a0f",
@@ -591,9 +1071,21 @@
 "aee53696f3",
 "2026-11-08"
 ],
+"/th/blog/ai-overviews-opt-out-brand-discovery/": [
+"f059fc6eff",
+"2026-12-13"
+],
 "/th/blog/ai-that-challenges-not-flatters/": [
 "1627d01b92",
 "2026-11-08"
+],
+"/th/blog/chatgpt-for-marketing-strategy/": [
+"42f98b9627",
+"2026-12-13"
+],
+"/th/blog/digital-marketing-trends-2027-reasoning/": [
+"20a5eca2ca",
+"2026-12-13"
 ],
 "/th/blog/evidence-layer-reasoning-models-market-signal/": [
 "3af8fbf1e5",
@@ -603,17 +1095,37 @@
 "f4a204eefb",
 "2026-11-08"
 ],
+"/th/blog/geo-vs-seo-what-changes/": [
+"a8b61e8e1c",
+"2026-12-13"
+],
 "/th/blog/long-context-brand-memory/": [
 "0b26dad3c8",
 "2026-11-08"
+],
+"/th/blog/marketing-engineer-reasoning-stack/": [
+"fe57ca95c2",
+"2026-12-13"
+],
+"/th/blog/measuring-ai-search-visibility/": [
+"5bf86536d7",
+"2026-12-13"
 ],
 "/th/blog/reasoning-era-marketing-team-design/": [
 "ea13d75e59",
 "2026-11-08"
 ],
+"/th/blog/reasoning-models-consumer-behaviour-research/": [
+"85ec14467c",
+"2026-12-13"
+],
 "/th/blog/reasoning-models-creative-development/": [
 "74a49c19c4",
 "2026-11-08"
+],
+"/th/blog/reasoning-models-email-marketing/": [
+"38102df151",
+"2026-12-13"
 ],
 "/th/blog/reasoning-models-marketing-measurement/": [
 "3764f2381d",
@@ -623,13 +1135,21 @@
 "b6a746759d",
 "2026-11-08"
 ],
+"/th/blog/seo-tools-for-ai-search/": [
+"74e314fce8",
+"2026-12-13"
+],
+"/th/blog/what-is-a-reasoning-model/": [
+"05011a8850",
+"2026-12-13"
+],
 "/vi/": [
-"be4d4b8845",
-"2026-11-08"
+"3fce6c33a4",
+"2026-12-13"
 ],
 "/vi/blog/": [
-"0ea31d10ee",
-"2026-11-08"
+"3f792568ff",
+"2026-12-13"
 ],
 "/vi/blog/agentic-research-workflows-marketing/": [
 "a9048c3328",
@@ -639,9 +1159,21 @@
 "e67c8c8583",
 "2026-11-08"
 ],
+"/vi/blog/ai-overviews-opt-out-brand-discovery/": [
+"3755f3cbc7",
+"2026-12-13"
+],
 "/vi/blog/ai-that-challenges-not-flatters/": [
 "1862eaa8ff",
 "2026-11-08"
+],
+"/vi/blog/chatgpt-for-marketing-strategy/": [
+"fb0244582f",
+"2026-12-13"
+],
+"/vi/blog/digital-marketing-trends-2027-reasoning/": [
+"6f5d80cd92",
+"2026-12-13"
 ],
 "/vi/blog/evidence-layer-reasoning-models-market-signal/": [
 "0e9ec08646",
@@ -651,17 +1183,37 @@
 "7810dc509a",
 "2026-11-08"
 ],
+"/vi/blog/geo-vs-seo-what-changes/": [
+"9a5400a1d2",
+"2026-12-13"
+],
 "/vi/blog/long-context-brand-memory/": [
 "be4d89202c",
 "2026-11-08"
+],
+"/vi/blog/marketing-engineer-reasoning-stack/": [
+"b56ba360b0",
+"2026-12-13"
+],
+"/vi/blog/measuring-ai-search-visibility/": [
+"2138238d12",
+"2026-12-13"
 ],
 "/vi/blog/reasoning-era-marketing-team-design/": [
 "92382b5736",
 "2026-11-08"
 ],
+"/vi/blog/reasoning-models-consumer-behaviour-research/": [
+"846f5b8c12",
+"2026-12-13"
+],
 "/vi/blog/reasoning-models-creative-development/": [
 "5838801554",
 "2026-11-08"
+],
+"/vi/blog/reasoning-models-email-marketing/": [
+"3834758745",
+"2026-12-13"
 ],
 "/vi/blog/reasoning-models-marketing-measurement/": [
 "1854d0895b",
@@ -671,13 +1223,21 @@
 "e4a1be83a8",
 "2026-11-08"
 ],
+"/vi/blog/seo-tools-for-ai-search/": [
+"3a62d197f8",
+"2026-12-13"
+],
+"/vi/blog/what-is-a-reasoning-model/": [
+"cd87cc14fa",
+"2026-12-13"
+],
 "/zh-hans/": [
-"32a511824d",
-"2026-11-08"
+"4166f3995e",
+"2026-12-13"
 ],
 "/zh-hans/blog/": [
-"67c05a65c8",
-"2026-11-08"
+"f16b4b221e",
+"2026-12-13"
 ],
 "/zh-hans/blog/agentic-research-workflows-marketing/": [
 "0ea159ce46",
@@ -687,9 +1247,21 @@
 "9823fec29e",
 "2026-11-08"
 ],
+"/zh-hans/blog/ai-overviews-opt-out-brand-discovery/": [
+"9a05e52359",
+"2026-12-13"
+],
 "/zh-hans/blog/ai-that-challenges-not-flatters/": [
 "df4607be15",
 "2026-11-08"
+],
+"/zh-hans/blog/chatgpt-for-marketing-strategy/": [
+"6cb34d9c4a",
+"2026-12-13"
+],
+"/zh-hans/blog/digital-marketing-trends-2027-reasoning/": [
+"9c3dfaeb83",
+"2026-12-13"
 ],
 "/zh-hans/blog/evidence-layer-reasoning-models-market-signal/": [
 "a44dbaf831",
@@ -699,17 +1271,37 @@
 "2c85809ed2",
 "2026-11-08"
 ],
+"/zh-hans/blog/geo-vs-seo-what-changes/": [
+"176175ed44",
+"2026-12-13"
+],
 "/zh-hans/blog/long-context-brand-memory/": [
 "2c43347c42",
 "2026-11-08"
+],
+"/zh-hans/blog/marketing-engineer-reasoning-stack/": [
+"f8f4d60a4b",
+"2026-12-13"
+],
+"/zh-hans/blog/measuring-ai-search-visibility/": [
+"b2561d3961",
+"2026-12-13"
 ],
 "/zh-hans/blog/reasoning-era-marketing-team-design/": [
 "21e0df2118",
 "2026-11-08"
 ],
+"/zh-hans/blog/reasoning-models-consumer-behaviour-research/": [
+"5f099147a7",
+"2026-12-13"
+],
 "/zh-hans/blog/reasoning-models-creative-development/": [
 "4277554067",
 "2026-11-08"
+],
+"/zh-hans/blog/reasoning-models-email-marketing/": [
+"d0997fccb6",
+"2026-12-13"
 ],
 "/zh-hans/blog/reasoning-models-marketing-measurement/": [
 "068888cb47",
@@ -719,13 +1311,21 @@
 "47446c444e",
 "2026-11-08"
 ],
+"/zh-hans/blog/seo-tools-for-ai-search/": [
+"049550f940",
+"2026-12-13"
+],
+"/zh-hans/blog/what-is-a-reasoning-model/": [
+"1f4f277575",
+"2026-12-13"
+],
 "/zh-hant/": [
-"9599f46749",
-"2026-11-08"
+"15fdd710bd",
+"2026-12-13"
 ],
 "/zh-hant/blog/": [
-"98279d4989",
-"2026-11-08"
+"982ca36e32",
+"2026-12-13"
 ],
 "/zh-hant/blog/agentic-research-workflows-marketing/": [
 "0b9b4b62f9",
@@ -735,9 +1335,21 @@
 "e5456d5dbe",
 "2026-11-08"
 ],
+"/zh-hant/blog/ai-overviews-opt-out-brand-discovery/": [
+"5a666cceeb",
+"2026-12-13"
+],
 "/zh-hant/blog/ai-that-challenges-not-flatters/": [
 "980371c707",
 "2026-11-08"
+],
+"/zh-hant/blog/chatgpt-for-marketing-strategy/": [
+"aada8b100d",
+"2026-12-13"
+],
+"/zh-hant/blog/digital-marketing-trends-2027-reasoning/": [
+"1fc5769af6",
+"2026-12-13"
 ],
 "/zh-hant/blog/evidence-layer-reasoning-models-market-signal/": [
 "150dfde808",
@@ -747,17 +1359,37 @@
 "925ed0cbe8",
 "2026-11-08"
 ],
+"/zh-hant/blog/geo-vs-seo-what-changes/": [
+"758e1515ce",
+"2026-12-13"
+],
 "/zh-hant/blog/long-context-brand-memory/": [
 "36a27b9dd5",
 "2026-11-08"
+],
+"/zh-hant/blog/marketing-engineer-reasoning-stack/": [
+"2e76c2961f",
+"2026-12-13"
+],
+"/zh-hant/blog/measuring-ai-search-visibility/": [
+"2e32407d83",
+"2026-12-13"
 ],
 "/zh-hant/blog/reasoning-era-marketing-team-design/": [
 "fa9a1d1f6c",
 "2026-11-08"
 ],
+"/zh-hant/blog/reasoning-models-consumer-behaviour-research/": [
+"69bfff2500",
+"2026-12-13"
+],
 "/zh-hant/blog/reasoning-models-creative-development/": [
 "6dc27891fe",
 "2026-11-08"
+],
+"/zh-hant/blog/reasoning-models-email-marketing/": [
+"1e43bc5f06",
+"2026-12-13"
 ],
 "/zh-hant/blog/reasoning-models-marketing-measurement/": [
 "fdbaa6c63d",
@@ -766,5 +1398,13 @@
 "/zh-hant/blog/reasoning-models-marketing-strategy/": [
 "5a56ec6378",
 "2026-11-08"
+],
+"/zh-hant/blog/seo-tools-for-ai-search/": [
+"a0075fbf4a",
+"2026-12-13"
+],
+"/zh-hant/blog/what-is-a-reasoning-model/": [
+"aba8ec6310",
+"2026-12-13"
 ]
 }

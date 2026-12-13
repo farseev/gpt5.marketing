@@ -17,10 +17,20 @@
 
 ## Key pages
 - [Home](https://gpt5.marketing/): GPT5 Marketing is an independent frontier AI strategy studio redesigning marketing workflows around reasoning models, grounded in SOMIN market signal.
-- [Blog](https://gpt5.marketing/blog/): ten articles
+- [Blog](https://gpt5.marketing/blog/): twenty articles
 - [Brand guidelines](https://gpt5.marketing/brand/)
 
 ## Articles
+- [What is a reasoning model? A plain-English guide for marketers](https://gpt5.marketing/blog/what-is-a-reasoning-model/): Searches for what a reasoning model is rose about 200% this quarter. What reasoning models do differently, which marketing work they help with, and where they still need human judgement.
+- [How to measure AI search visibility when there is no ranking report](https://gpt5.marketing/blog/measuring-ai-search-visibility/): Searches about AI search visibility grew more than tenfold this quarter. What to track when assistants answer instead of listing links, and how to build a simple visibility baseline.
+- [Choosing an SEO tool when answers come from AI](https://gpt5.marketing/blog/seo-tools-for-ai-search/): Searches for the best SEO tool rose about 1,700% this quarter. What a search tool needs to do now that assistants answer questions, and five criteria for choosing one.
+- [When people switch off AI Overviews: what it means for brand discovery](https://gpt5.marketing/blog/ai-overviews-opt-out-brand-discovery/): In Singapore, searches for how to get rid of AI Overviews rose about 650% this quarter. What the opt-out trend says about searchers, and how brands should plan for two kinds of results page.
+- [GEO vs SEO: what generative engine optimisation actually changes](https://gpt5.marketing/blog/geo-vs-seo-what-changes/): Searches about AI search visibility grew more than tenfold this quarter, and generative engine optimisation is the term many teams have reached for. What stays the same as SEO, what changes, and what to do first.
+- [What a marketing engineer builds: the reasoning stack behind modern marketing](https://gpt5.marketing/blog/marketing-engineer-reasoning-stack/): Searches for the marketing engineer title grew more than tenfold this quarter. The four layers a marketing engineer builds for reasoning-era work, and how to scope the role.
+- [Using ChatGPT for marketing strategy: when to make it think](https://gpt5.marketing/blog/chatgpt-for-marketing-strategy/): Searches for how to use ChatGPT for marketing rose about 80% this quarter. Why strategy questions need a different approach from copy tasks, and a five-step pattern for asking for deeper thinking.
+- [Reasoning models and consumer behaviour research: hypotheses, not answers](https://gpt5.marketing/blog/reasoning-models-consumer-behaviour-research/): Searches about understanding consumer behaviour rose about 180% this quarter. How reasoning models can speed up consumer research, where they mislead, and a workflow that keeps real people at the centre.
+- [Digital marketing trends 2027: a shortlist for the reasoning era](https://gpt5.marketing/blog/digital-marketing-trends-2027-reasoning/): Searches for new trends in digital marketing rise every December, this year by about 180%. Five shifts that matter for 2027 planning, and the one question to ask of each before you budget for it.
+- [Reasoning models in email marketing: segment logic before subject lines](https://gpt5.marketing/blog/reasoning-models-email-marketing/): Searches for email marketing trends rose about 250% this quarter. Where deep reasoning helps an email programme most, from segmentation to send logic, and why subject lines are the least of it.
 - [What Reasoning Models Change About Marketing Strategy](https://gpt5.marketing/blog/reasoning-models-marketing-strategy/): Thinking got cheap; evidence and judgment did not. How to redesign strategy workflows around reasoning models and live market signal.
 - [Fast vs Thinking Mode: Routing Marketing Work by Depth](https://gpt5.marketing/blog/fast-vs-thinking-mode-marketing-tasks/): Which marketing tasks need deep reasoning and which need speed? A triage method for routing work between fast and thinking AI modes.
 - [Long Context as Brand Memory: Feeding Models the Whole Brand](https://gpt5.marketing/blog/long-context-brand-memory/): How to build a curated brand memory pack for long-context models so AI work reflects your brand, not the category average.
@@ -51,6 +61,424 @@
 
 
 # Full articles
+
+
+# What is a reasoning model? A plain-English guide for marketers
+URL: https://gpt5.marketing/blog/what-is-a-reasoning-model/ · Published 2026-12-13
+
+A reasoning model is an AI model that works through a problem in intermediate steps before it answers, instead of replying in one pass. That extra thinking makes it better at tasks with trade-offs, such as positioning, budget logic and briefs, and slower and costlier for simple jobs. For marketers, the value comes from giving it real evidence and clear criteria, then judging its answer.
+
+## What is the signal?
+
+On Google Trends, searches for "what is a reasoning model" rose about 200% this quarter. The term has moved from AI research into marketing meetings, often without a shared definition. Teams that cannot say what the model is doing cannot decide when to use it.
+
+## What does a reasoning model do differently?
+
+A standard chat model predicts an answer in one pass. A reasoning model spends extra computation working through the problem first: breaking it into parts, testing options and checking its own steps. Most major AI providers now offer a thinking or reasoning mode alongside a faster default.
+
+> A reasoning model does not know more. It thinks longer about what you give it.
+
+## Which marketing work does it help with?
+
+- **Trade-offs:** positioning options, audience prioritisation and channel mix.
+
+- **Logic chains:** budget scenarios, measurement plans and post-mortems.
+
+- **Critique:** stress-testing a brief or strategy against stated criteria.
+
+- **Not needed for:** reformatting, short copy variants, tagging and summaries.
+
+## Where does it still need people?
+
+Reasoning quality depends on input quality. A model reasoning over stale or invented market facts produces a confident, well-structured wrong answer. It also cannot own the decision. People set the criteria, supply the evidence and choose.
+
+## What does a worked example look like?
+
+An illustrative beverage brand asked a fast model which audience to prioritise for a launch and got a generic answer. The team re-ran the question in thinking mode with current audience conversation, margin data and three explicit criteria. The model compared options, named what would make each fail and recommended one. The strategist chose a different option, but used two of the model's failure tests in the plan.
+
+## Where should teams start?
+
+Classify your work by depth first, as in [fast vs thinking mode](https://gpt5.marketing/blog/fast-vs-thinking-mode-marketing-tasks/), and give every deep task an evidence layer, as in [the evidence layer](https://gpt5.marketing/blog/evidence-layer-reasoning-models-market-signal/). [SOMIN](https://somin.ai/) supplies the market signal we reason over.
+
+## FAQ
+
+- **What is a reasoning model?** An AI model that works through a problem in intermediate steps before answering, which improves performance on complex, multi-step tasks.
+- **Is a reasoning model always better?** No. It is slower and costlier, and adds little to simple tasks such as reformatting, tagging or short copy variants.
+- **How should marketers use reasoning models?** For decisions with trade-offs, with real evidence and explicit criteria supplied, and with a person making the final call.
+
+
+# How to measure AI search visibility when there is no ranking report
+URL: https://gpt5.marketing/blog/measuring-ai-search-visibility/ · Published 2026-12-13
+
+AI search visibility is how often, and how accurately, AI assistants mention or cite your brand when people ask questions in your category. There is no single ranking report, so measure it with a fixed set of real customer questions, run on a schedule across the assistants your audience uses, and track mention rate, citation rate, accuracy and sentiment over time.
+
+## What is the signal?
+
+Searches about AI search visibility grew more than tenfold on Google Trends this quarter. Marketing leaders are being asked whether the brand shows up in AI answers, and most do not yet have a number.
+
+## Why can't you just check rankings?
+
+Assistants do not return a stable list. Answers vary by wording, by model version, by location and from one run to the next. A single screenshot proves nothing. You need a repeatable sample.
+
+## What should you track?
+
+- **Mention rate:** the share of answers that name your brand.
+
+- **Citation rate:** the share that link to or cite your own pages.
+
+- **Accuracy:** whether what is said about you is correct and current.
+
+- **Company kept:** which competitors appear alongside you, and in what order.
+
+> Visibility without accuracy is a liability. Track what the answer says, not only whether you are in it.
+
+## How do you build a baseline?
+
+Start with 30 to 50 questions your customers really ask, taken from search data, sales calls and social conversation. Run each question several times per assistant each month, record the answers, and score them with a simple rubric. A reasoning model can do the first-pass scoring if you give it the rubric and ask it to quote the evidence for each score.
+
+## What does a worked example look like?
+
+An illustrative software company found it was mentioned in about a third of category answers, but half of those mentions described a pricing plan it had retired. Fixing the outdated pages and adding a clear comparison page raised accuracy within two cycles, and its citation rate followed.
+
+## Where does this fit?
+
+Pair visibility tracking with the measurement discipline in [reasoning models and measurement](https://gpt5.marketing/blog/reasoning-models-marketing-measurement/). Our sister brand [SNMRush](https://snmrush.com/) covers search tooling, and [GPT3 Marketing](https://gpt3.marketing/blog/writing-for-ai-search/) covers writing content assistants cite.
+
+## FAQ
+
+- **What is AI search visibility?** How often and how accurately AI assistants mention or cite your brand when people ask questions in your category.
+- **How often should we measure it?** Monthly is enough for most brands, using the same question set so changes over time are comparable.
+- **Can we track AI visibility automatically?** Partly. Tools can run and record questions, but scoring accuracy and sentiment still needs a clear rubric and human review of samples.
+
+
+# Choosing an SEO tool when answers come from AI
+URL: https://gpt5.marketing/blog/seo-tools-for-ai-search/ · Published 2026-12-13
+
+The best SEO tool for the AI search era still covers the basics, such as keywords, technical health and backlinks, but also tracks how assistants answer questions in your category, shows which sources they cite, and connects search demand to real audience conversation. Choose on data coverage, AI answer tracking, update frequency, exportable data and fit with your team's workflow, not on feature count.
+
+## What is the signal?
+
+On Google Trends, searches for "best seo tool" rose about 1,700% this quarter, alongside fast-growing searches about AI search visibility. Teams are re-evaluating their stack because the questions they need answered have changed.
+
+## What has changed about the job?
+
+Classic tools report where your pages rank for keywords. Increasingly, the first thing a searcher sees is an AI answer that summarises several sources. A useful tool now has to tell you what those answers say, which sources they draw on and whether you are one of them.
+
+## What criteria matter?
+
+- **Data coverage:** the markets, languages and search engines you actually sell in.
+
+- **AI answer tracking:** repeatable monitoring of assistant answers and citations.
+
+- **Freshness:** how often keyword, ranking and answer data is updated.
+
+- **Exportable data:** raw data you can feed into your own analysis and reasoning models.
+
+- **Workflow fit:** whether your team will open it weekly, not just at renewal time.
+
+> A tool earns its place when it changes a decision, not when it adds a dashboard.
+
+## What does a worked example look like?
+
+An illustrative retail team trialled three tools against ten real questions it needed answered each month. Only one could show which pages AI answers cited in its markets and export the data cleanly. The team chose it over a larger suite and used the savings for audience research.
+
+## What should sit beside the tool?
+
+Search data shows what people type; social conversation shows why. Combine both, as in [the evidence layer](https://gpt5.marketing/blog/evidence-layer-reasoning-models-market-signal/). Our sister brands [SNMRush](https://snmrush.com/) and [SoMonitor](https://somonitor.ai/) go deeper on search and social monitoring.
+
+## FAQ
+
+- **What is the best SEO tool?** The one that covers your markets, tracks AI answers and citations, updates often and fits how your team works. There is no single best for everyone.
+- **Do I need a separate tool for AI search?** Not always. Some SEO suites now track AI answers; otherwise a lightweight tracker beside your main tool can work.
+- **How should I trial an SEO tool?** Test it against a short list of real questions you need answered each month, and choose the one that answers them best.
+
+
+# When people switch off AI Overviews: what it means for brand discovery
+URL: https://gpt5.marketing/blog/ai-overviews-opt-out-brand-discovery/ · Published 2026-12-13
+
+A growing group of searchers is actively avoiding AI Overviews, using filters and workarounds to see plain links. Brands should plan for two audiences: people who read AI summaries and people who skip them. That means being cited accurately in AI answers and still earning the click with clear, trustworthy pages and specific titles.
+
+## What is the signal?
+
+In Singapore, searches for how to get rid of AI Overviews rose about 650% on Google Trends this quarter, and searches for how to remove AI from Google search rose about 100% more broadly. A visible group of searchers would rather see links than a summary.
+
+## Why are people opting out?
+
+Our listening points to three reasons: answers that were wrong or too general, a preference for choosing sources themselves, and fatigue with AI-generated content in general. These are often experienced, high-intent searchers, the people brands most want to reach.
+
+> The searchers who skip the summary are often the ones closest to a decision.
+
+## What does this mean for brands?
+
+- **Two results pages:** one led by an AI summary, one of plain links. You need to work in both.
+
+- **Titles that earn the click:** specific, honest titles matter more when people choose for themselves.
+
+- **Accuracy in summaries:** for those who do read them, what the answer says about you still matters.
+
+- **Trust signals:** clear authorship, dates and sources on your own pages.
+
+## What does a worked example look like?
+
+An illustrative financial services brand noticed its traffic from AI summaries was flat while plain-link clicks on comparison pages grew. It rewrote vague page titles into specific ones, added named authors and update dates, and corrected two outdated facts that AI answers were repeating. Click-through from both kinds of results improved.
+
+## How should teams plan?
+
+Track how assistants describe you, as in [measuring AI search visibility](https://gpt5.marketing/blog/measuring-ai-search-visibility/), and keep evidence on your pages current. Our sister consultancy [Mindfuse](https://mindfuse.sg/) studies how Singapore audiences are responding to AI in search.
+
+## FAQ
+
+- **Can people turn off Google AI Overviews?** There is no simple off switch, but searchers can use Google's Web filter to see plain links, and many use workarounds.
+- **Do AI Overviews reduce clicks to websites?** They can for simple questions. For considered decisions, many searchers still click through to sources they trust.
+- **What should brands do about AI Overviews?** Keep facts accurate so summaries describe you correctly, and write specific, trustworthy pages that earn the click from people who skip them.
+
+
+# GEO vs SEO: what generative engine optimisation actually changes
+URL: https://gpt5.marketing/blog/geo-vs-seo-what-changes/ · Published 2026-12-13
+
+Generative engine optimisation, or GEO, is the work of making your brand easy for AI assistants to find, understand and cite. It builds on SEO rather than replacing it: crawlable pages, clear structure and authority still matter. What changes is the emphasis: direct answers, consistent facts across the web, and evidence that assistants can quote accurately.
+
+## What is the signal?
+
+Searches about AI search visibility grew more than tenfold on Google Trends this quarter. Generative engine optimisation is the name many teams have adopted, and vendors are selling it as a new discipline. Most of it is good SEO with a different emphasis.
+
+## What stays the same?
+
+- **Crawlability:** assistants that search the web still need pages they can read.
+
+- **Structure:** clear headings, short sections and descriptive titles.
+
+- **Authority:** being referenced by sources others trust.
+
+## What changes?
+
+- **Direct answers:** a one- or two-sentence answer near the top of a page is easy to quote.
+
+- **Consistency:** assistants compare sources, so facts about you must match across your site, listings and partners.
+
+- **Question coverage:** pages built around the real questions customers ask, not just keywords.
+
+- **Evidence:** specific numbers, dates and examples that make a claim worth citing.
+
+> GEO is not a new trick. It is SEO for a reader that compares every source before answering.
+
+## What does a worked example look like?
+
+An illustrative travel company found assistants quoting three different cancellation policies for it, taken from old blog posts and a partner site. It consolidated the policy into one page with a short answer at the top, updated the partner listing and removed outdated posts. Within weeks, answers described the policy consistently.
+
+## What should teams do first?
+
+Audit what assistants say about you, as in [measuring AI search visibility](https://gpt5.marketing/blog/measuring-ai-search-visibility/), then fix inconsistencies before writing anything new. [GPT3 Marketing](https://gpt3.marketing/blog/writing-for-ai-search/) covers how to write pages assistants cite.
+
+## FAQ
+
+- **What is generative engine optimisation?** The work of making a brand easy for AI assistants to find, understand and cite accurately in their answers.
+- **Is GEO replacing SEO?** No. It builds on the same foundations of crawlable, well-structured, authoritative pages, with more emphasis on direct answers and consistent facts.
+- **What is the first step in GEO?** Audit what assistants currently say about your brand and fix inconsistent or outdated facts across your site and listings.
+
+
+# What a marketing engineer builds: the reasoning stack behind modern marketing
+URL: https://gpt5.marketing/blog/marketing-engineer-reasoning-stack/ · Published 2026-12-13
+
+A marketing engineer builds the systems that let a marketing team use AI reliably: the data feeds that supply evidence, the prompt and template library, the routing that sends each task to the right model depth, and the checks that catch errors before they ship. The role sits between marketing and engineering, and works best with clear owners on the marketing side for every output.
+
+## What is the signal?
+
+Searches for the marketing engineer title grew more than tenfold on Google Trends this quarter. Companies are hiring for it before agreeing what it means. In reasoning-era teams, we see it as the person who builds the stack.
+
+## What are the four layers?
+
+- **Evidence:** feeds of audience conversation, performance data and first-party data that reasoning steps can use.
+
+- **Instructions:** a versioned library of prompts, templates and brand rules.
+
+- **Routing:** rules that send each task to fast or deep reasoning, or to a person.
+
+- **Checks:** automated tests and sampling that catch wrong facts and drift.
+
+> The marketing engineer does not make the call. They make sure the call is made on good evidence.
+
+## How should you scope the role?
+
+Start with one workflow that repeats weekly and costs real time, such as competitor monitoring or campaign reporting. Have the engineer rebuild it end to end, with a named marketer owning the output. Expand only once that workflow is trusted.
+
+## What does a worked example look like?
+
+An illustrative consumer brand hired a marketing engineer to rebuild its weekly competitor report. The engineer connected social listening and ad library data, wrote a reasoning step that compared changes against last week with quoted evidence, and set up a check that flagged any claim without a source. The report went from a day of work to an hour of review, and the brand manager stopped rewriting it.
+
+## Where does this fit?
+
+Team design for this era is covered in [marketing team design for the reasoning era](https://gpt5.marketing/blog/reasoning-era-marketing-team-design/). Our sister agency [AgentC](https://agentc.marketing/) writes about running AI agents, and [SOMIN](https://somin.ai/) supplies the evidence layer.
+
+## FAQ
+
+- **What does a marketing engineer do?** Builds the data feeds, prompt libraries, routing rules and checks that let a marketing team use AI reliably.
+- **Is a marketing engineer a developer?** Usually a hybrid: comfortable with data, APIs and automation, and fluent in marketing goals and language.
+- **Where should a marketing engineer start?** With one repeated, time-consuming workflow, rebuilt end to end with a named marketer owning the output.
+
+
+# Using ChatGPT for marketing strategy: when to make it think
+URL: https://gpt5.marketing/blog/chatgpt-for-marketing-strategy/ · Published 2026-12-13
+
+ChatGPT can help with marketing strategy when you treat it as a thinking partner, not an answer machine. For strategy questions, ask for deeper reasoning, give it current evidence about your audience and market, state your decision criteria, ask for several options with the conditions under which each would fail, and make the final choice yourself.
+
+## What is the signal?
+
+Searches for "how to use chatgpt for marketing" rose about 80% on Google Trends this quarter. Most guides focus on copy. The bigger gains, and the bigger risks, are in strategy.
+
+## Why are strategy questions different?
+
+A copy task has a known answer shape. A strategy question has trade-offs, and a quick answer tends to be fluent, reasonable and generic: the same advice any brand in your category would get. ChatGPT's router responds to explicit intent, so asking it to think carefully and compare options is a real lever.
+
+## What is the five-step pattern?
+
+- **Frame:** state the decision, the time horizon and who it affects.
+
+- **Evidence:** paste current audience conversation, performance data and constraints.
+
+- **Criteria:** say how options will be judged, such as margin, reach or brand fit.
+
+- **Options:** ask for three distinct options, each with the conditions under which it fails.
+
+- **Challenge:** ask it to argue against its own preferred option.
+
+> Ask for the failure conditions. They are usually more useful than the recommendation.
+
+## What does a worked example look like?
+
+An illustrative home-appliance brand asked which message to lead with for a year-end campaign and got a generic answer about quality and value. Re-run with the five-step pattern and a month of customer conversation, the model proposed three positions, one around energy bills that the team had not considered, and named what would make each one fail. The team tested two of them.
+
+## Where does this fit?
+
+For which tasks go deep and which go fast, see [fast vs thinking mode](https://gpt5.marketing/blog/fast-vs-thinking-mode-marketing-tasks/). For a model that pushes back, see [AI that challenges, not flatters](https://gpt5.marketing/blog/ai-that-challenges-not-flatters/). Copy and editing workflows are covered by our sister brand [GPT3 Marketing](https://gpt3.marketing/).
+
+## FAQ
+
+- **Can ChatGPT create a marketing strategy?** It can generate and stress-test options, but the quality depends on the evidence and criteria you give it, and a person should make the decision.
+- **How do I get ChatGPT to think more deeply?** Use thinking mode where available, state that the question needs careful comparison, and give it explicit criteria and evidence.
+- **What should I never ask ChatGPT to decide alone?** Positioning, budget allocation and anything with legal or reputational risk. Use it to inform those decisions, not to make them.
+
+
+# Reasoning models and consumer behaviour research: hypotheses, not answers
+URL: https://gpt5.marketing/blog/reasoning-models-consumer-behaviour-research/ · Published 2026-12-13
+
+Reasoning models are useful in consumer behaviour research for generating hypotheses, structuring messy data and spotting patterns across large volumes of conversation. They are not a substitute for real consumers: simulated respondents reflect training data, not your market today. Use them to decide what to ask and where to look, then validate with real behaviour and real voices.
+
+## What is the signal?
+
+On Google Trends, searches about understanding consumer behaviour rose about 180% this quarter. Teams want to know why people buy, and many are asking AI to tell them.
+
+## Where do reasoning models help?
+
+- **Hypotheses:** listing possible drivers of a behaviour before research starts.
+
+- **Structuring:** clustering thousands of comments, reviews and posts into themes.
+
+- **Tensions:** naming the conflicts in what people say, such as wanting convenience but distrusting delivery fees.
+
+- **Research design:** drafting questions and spotting gaps in a study plan.
+
+## Where do they mislead?
+
+Asking a model to play a consumer gives you a plausible average of what it has read, not what your customers think this month. Simulated answers are fluent and consistent, which makes them feel reliable. They also miss the local, recent and unexpected, which is often where the insight is.
+
+> A model can tell you where to look. Only real people can tell you what is there.
+
+## What does a worked example look like?
+
+An illustrative grocery delivery brand asked a reasoning model why customers were cancelling and got a tidy list: price, delivery windows and product range. Running the same question over three months of real customer conversation surfaced something the list missed: substitutions people had not approved. Fixing substitution settings did more for retention than a price promotion.
+
+## What workflow keeps people at the centre?
+
+Generate hypotheses with the model, test them against real conversation and behaviour, then let the model structure what you found. We describe the evidence step in [the evidence layer](https://gpt5.marketing/blog/evidence-layer-reasoning-models-market-signal/) and agentic research in [agentic research for marketers](https://gpt5.marketing/blog/agentic-research-workflows-marketing/). [SOMIN](https://somin.ai/) and our sister consultancy [Mindfuse](https://mindfuse.sg/) work on the real-voice side.
+
+## FAQ
+
+- **Can AI replace consumer research?** No. It can speed up hypothesis generation and analysis, but it cannot replace evidence from real consumers in your market.
+- **Are synthetic respondents reliable?** They are useful for drafting and testing questions, but their answers reflect training data rather than current, local behaviour.
+- **How should reasoning models be used in consumer research?** To generate hypotheses and structure real data, with conclusions checked against real conversation and behaviour.
+
+
+# Digital marketing trends 2027: a shortlist for the reasoning era
+URL: https://gpt5.marketing/blog/digital-marketing-trends-2027-reasoning/ · Published 2026-12-13
+
+Five shifts matter most for 2027 digital marketing plans: AI answers becoming a discovery channel, reasoning models moving into planning and measurement, audiences growing wary of generic AI content, owned channels such as email regaining value, and marketing engineering becoming a role. For each, ask what decision it changes for your brand before budgeting for it.
+
+## What is the signal?
+
+Every December, searches for "new trends in digital marketing" rise as teams plan. This year they rose about 180% on Google Trends, while searches about AI search visibility grew more than tenfold and searches for what a reasoning model is rose about 200%.
+
+## Which five shifts matter?
+
+- **AI answers as discovery:** assistants now shape which brands people consider.
+
+- **Reasoning in planning:** deeper models are moving from copy into strategy, budgets and measurement.
+
+- **Wariness of generic AI:** audiences skip content that could come from anyone.
+
+- **Owned channels return:** email and communities matter more as reach gets harder.
+
+- **Marketing engineering:** teams need someone to build and maintain the AI stack.
+
+> A trend belongs in your plan only if it changes a decision you would otherwise make.
+
+## What question should you ask of each?
+
+For every trend, write down the decision it would change: a budget line, a hire, a channel, a message. If you cannot name one, leave it out of the plan and watch it instead. This keeps the plan short and the budget honest.
+
+## What does a worked example look like?
+
+An illustrative fashion retailer started its 2027 planning with a list of fourteen trends. Applying the one-question test cut it to four, each tied to a decision: an AI visibility baseline, a marketing engineer hire, a reasoning step in monthly reporting and a rebuilt email programme. The rest went on a watch list reviewed each quarter.
+
+## Where can you go deeper?
+
+Start with [what a reasoning model is](https://gpt5.marketing/blog/what-is-a-reasoning-model/) and [measuring AI search visibility](https://gpt5.marketing/blog/measuring-ai-search-visibility/). Our sister community [Marketing Mondays](https://mondays.marketing/) shares weekly signals through the year.
+
+## FAQ
+
+- **What are the main digital marketing trends for 2027?** AI answers as a discovery channel, reasoning models in planning, audience wariness of generic AI content, the return of owned channels and the rise of marketing engineering.
+- **How should we choose which trends to act on?** Act on a trend only if you can name a specific decision it changes, such as a budget line, hire or channel.
+- **Should every brand invest in AI search?** Most should at least measure how assistants describe them. Bigger investment depends on how much your category relies on research before purchase.
+
+
+# Reasoning models in email marketing: segment logic before subject lines
+URL: https://gpt5.marketing/blog/reasoning-models-email-marketing/ · Published 2026-12-13
+
+In email marketing, reasoning models add the most value upstream of the copy: deciding which segments exist and why, what each segment needs to hear next, when to send and when to stay quiet, and how to read results without fooling yourself. Subject lines and variants are fast-mode tasks. The decisions about who gets what are where deeper thinking pays off.
+
+## What is the signal?
+
+On Google Trends, searches for "email marketing trends" rose about 250% this quarter, and in Singapore "what is EDM" is a breakout search. As social reach gets harder, teams are revisiting email, often starting with AI-written subject lines.
+
+## Where does deep reasoning help most?
+
+- **Segment logic:** which groups behave differently, and what evidence shows it.
+
+- **Journey design:** what each segment needs next, based on what they did last.
+
+- **Send discipline:** when to send, and when silence protects the list.
+
+- **Reading results:** separating real lift from seasonality and audience mix.
+
+> Better subject lines improve one email. Better segment logic improves every email after it.
+
+## Where is fast mode enough?
+
+Subject line variants, preview text, segment versions of approved copy and plain-text checks. These have a known answer shape and benefit from volume, with a person choosing.
+
+## What does a worked example look like?
+
+An illustrative beauty brand sent the same weekly promotion to its whole list. A reasoning pass over purchase history and replies suggested three segments with different needs: replenishment buyers, gift buyers and lapsed customers. The brand built a short journey for each and cut weekly sends to lapsed customers. Revenue per send rose and unsubscribes fell.
+
+## Where does this fit?
+
+Keep a whole-brand view in the model, as in [long context as brand memory](https://gpt5.marketing/blog/long-context-brand-memory/). Our sister brand [GPT3 Marketing](https://gpt3.marketing/blog/ai-email-copy-that-sounds-human/) covers keeping email copy human, and [FMedia](https://fmedia.marketing/) covers the profit maths of email versus paid media.
+
+## FAQ
+
+- **How can AI improve email marketing?** By helping decide segments, journeys and send timing from real behaviour data, as well as generating copy variants for testing.
+- **Should AI write our marketing emails?** It can draft variants, but the opening line, main point and sign-off work best written by a person in a recognisable voice.
+- **What is EDM?** EDM stands for electronic direct mail, a term used in Singapore and other markets for marketing email sent to subscribers.
 
 
 # What Reasoning Models Change About Marketing Strategy
